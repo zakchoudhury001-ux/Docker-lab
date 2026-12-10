@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Zak Lab | Developer Workspace</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="logo">Zak <span>Lab.</span></div>
+
+        <div class="nav-status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+    </header>
+
+
+    <main class="container">
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-intro">
+
+                <p class="eyebrow">PERSONAL DEVELOPER ENVIRONMENT</p>
+
+                <h1>
+                    Welcome to<br>
+                    <span>Zak Lab.</span>
+                </h1>
+
+                <p class="hero-description">
+                    A personal space to build, experiment and understand
+                    how technology works through hands-on projects.
+                </p>
+
+            </div>
+
+
+            <!-- ABOUT ME SECTION -->
+            <div class="about-me">
+
+                <!-- RETRO COMPUTER -->
+                <div class="retro-computer">
+
+                    <div class="computer-screen">
+
+                        <div class="screen-content">
+                            <span class="claude-symbol">✳</span>
+
+                            <span>
+                                Claude<br>
+                                Code<span class="cursor">_</span>
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="computer-base">
+                        <div class="keyboard"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- INTRODUCTION -->
+                <div class="speech-bubble">
+
+                    <p class="bubble-label">A LITTLE ABOUT ME</p>
+
+                    <h3>Hey, I'm Zak! 👋</h3>
+
+                    <p>
+                        I'm 25, studying with CoderCo and working towards
+                        becoming a DevOps Engineer.
+                    </p>
+
+                    <p>
+                        I use this space to document my journey, build
+                        practical projects and develop my understanding
+                        of cloud infrastructure, automation and systems.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT WORKSPACE -->
+        <section class="projects">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">BUILT & EXPERIMENTED</p>
+                    <h2>My Workspace.</h2>
+                </div>
+
+                <span class="project-count">02 PROJECTS</span>
+
+            </div>
+
+
+            <div class="project-grid">
+
+                <!-- PROJECT 01 -->
+                <article class="project-card">
+
+                    <span class="project-number">
+                        01 / CLOUD INFRASTRUCTURE
+                    </span>
+
+                    <h3>AWS EC2 + NGINX</h3>
+
+                    <p>
+                        Deployed a web server on AWS EC2 using NGINX,
+                        with Cloudflare for DNS and external access.
+                    </p>
+
+                    <span class="project-label">
+                        AWS · LINUX · NGINX
+                    </span>
+
+                    <a
+                        class="project-link"
+                        href="https://github.com/zakchoudhury001-ux/aws-ec2-nginx-cloudflare"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        VIEW PROJECT ↗
+                    </a>
+
+                </article>
+
+
+                <!-- PROJECT 02 -->
+                <article class="project-card">
+
+                    <span class="project-number">
+                        02 / IDENTITY MANAGEMENT
+                    </span>
+
+                    <h3>Active Directory Home Lab</h3>
+
+                    <p>
+                        Built a Windows Server lab to explore Active
+                        Directory, domain services and enterprise
+                        identity management.
+                    </p>
+
+                    <span class="project-label">
+                        WINDOWS SERVER · ACTIVE DIRECTORY
+                    </span>
+
+                    <a
+                        class="project-link"
+                        href="https://github.com/zakchoudhury001-ux/active-directory-home-lab"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        VIEW PROJECT ↗
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LIVE PROJECT STATUS -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <p class="stat-label">ENVIRONMENT</p>
+                <h3>Development</h3>
+            </div>
+
+            <div class="stat-card">
+                <p class="stat-label">DATABASE</p>
+                <h3>Redis Connected</h3>
+            </div>
+
+            <div class="stat-card">
+                <p class="stat-label">TOTAL VISITS</p>
+                <h3>{{ visits }}</h3>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <span>ZAK LAB © 2026</span>
+
+        <span>BUILT WITH FLASK + REDIS</span>
+
+    </footer>
+
+</body>
+</html>
